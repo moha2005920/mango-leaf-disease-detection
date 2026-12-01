@@ -366,7 +366,7 @@ Model predictions may be affected by image quality, lighting conditions, backgro
 
 Junior Data Scientist | AI & Machine Learning
 
-- GitHub: Add your GitHub profile link
+- GitHub: https://github.com/moha2005920
 - LinkedIn: [Mohammed Kamel](https://www.linkedin.com/in/mohammed-kamel-2005m/)
 
 ---
